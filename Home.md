@@ -29,4 +29,4 @@ Welcome to the git_test wiki!
 # 문서 링크
 [[TEST1](https://github.com)]
 [[테스트 링크]{http://www.naver.com)]
-[[미생성된 문서](https://github.com/KimJiHyeon09/git_test/wiki/)위키생성]
+[[미생성된 문서](https://github.com/KimJiHyeon09/git_test/wiki/위키생성)]
